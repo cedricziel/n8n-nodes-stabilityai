@@ -28,7 +28,7 @@ importers:
         version: 5.0.1
       n8n-workflow:
         specifier: ^3.7.2
-        version: 3.7.2(zod@4.6.7)
+        version: 3.7.3(zod@4.6.7)
       prettier:
         specifier: ^3.4.2
         version: 3.10.3
@@ -56,8 +56,8 @@ packages:
   '@codemirror/streamparser@6.0.0':
     resolution: {integrity: sha512-JTFPF6xrfjt0mnfGPgzcLiMwYmvIyNaoizp8BYzv8FE8KrT6GBGDZ190rtt+O7Wke3gG/MFHyiY9YGNeimof4w==}
 
-  '@codemirror/view@6.44.4':
-    resolution: {integrity: sha512-maYm2JmzsFS2M48pVUJrWpUFb3DSt8NrmQXOhkov0poun+2ZWfVMm+46DhBmafTW1vK52pxXD7CMBZfhNMr8lA==}
+  '@codemirror/view@6.44.5':
+    resolution: {integrity: sha512-mFVeR1A4126S6l/N6kaCLENrbXu3JhLRC1ClR62l1vG8YtS8ACL5YM3WGvIM7SBezmFcrNvBVB+rnThHNM5iJQ==}
 
   '@eslint-community/eslint-utils@4.10.1':
     resolution: {integrity: sha512-cuadcxVFE8sDK6iWJbs8Sn0av2Nrh2QSGQhVlBW9AaAHqHwjWsZHT8LJ4hFGPh7ASBV2deFdM7H/DPjulmh8rg==}
@@ -156,14 +156,14 @@ packages:
   '@n8n/errors@1.5.0':
     resolution: {integrity: sha512-SiQZZITQfaS4zzs0dCbbZV5yb7X3HhFQd154sQo0kAAgosFCkb4RfYiCIJT/tHNj5zOM3fJPSPCSNzfkWLA7/A==}
 
-  '@n8n/expression-runtime@1.7.1':
-    resolution: {integrity: sha512-XhwqKPmA5CGyQsWIUm5sqIisSM9y7eRF+uEka8oQqM4rpkuKfFFmDim9tNx7QZnQhK09zfe+LMJAjeGXD7ydCA==}
+  '@n8n/expression-runtime@1.7.2':
+    resolution: {integrity: sha512-hj0C4tQPlRVuWYCI0KMeNEvl09ybokpefVA8AzjWmCd1DrfSdkEeH/ftmeVYOt6Kodm3yjq7WiRdm6SStw4l2Q==}
 
   '@n8n/tournament@2.6.0':
     resolution: {integrity: sha512-Me06nB3V8Sx4cEC6idQjV3bdUYmDuzsBAVL2g+Qs+8BY5FUZQUJm/pEJEIihC2m2hwAXbvWdyz9OeaD/7HzGiw==}
 
-  '@n8n/utils@2.7.1':
-    resolution: {integrity: sha512-z87MWAqWCWxe/cxwrZeaUoIhD/3kEYlaMFUUlJ1LM2hSPyeTTz8fpJP1875hKMFxvmM4814T/C0YI7twyMX2lw==}
+  '@n8n/utils@2.7.2':
+    resolution: {integrity: sha512-M4VwpOYmmfz3BAD0QnMz3ERBop6Z5lkwYV+RlHnJ09f5UA/ZhCfcPZG4r1ABDuqT48++1RK4xsdyPj8TgLbYsQ==}
 
   '@types/estree@1.0.11':
     resolution: {integrity: sha512-YBdNe5JcjYR0sPhJW1QIeRCmI11YhYvaRuGCs9+WCeTTb+Yhb2BE2XMe5/wAqF10FK5g3+q1PDhQABfT7aX0gg==}
@@ -1012,8 +1012,8 @@ packages:
     resolution: {integrity: sha512-32GSKM3Wyc8dg/p39lWPKYu8zci9mJFzV1Np9Of0ZEpe6Fhssn/FbI7ywAMd40uX+p3ZKh3T5EeCFv81qS3HmQ==}
     engines: {node: '>= 10.13.0'}
 
-  n8n-workflow@3.7.2:
-    resolution: {integrity: sha512-L8psgJVYG/nLSkKOLq3AM4o72yOAdRqMG+mVqdu+6NgDGvtxwqrDKYL3J4cghYJYr7s22kJEsYDue4bQwJ2svg==}
+  n8n-workflow@3.7.3:
+    resolution: {integrity: sha512-bSPXQ2cYgcxmBS550B5k73suTa7R8aXB4gkWtPoX2zWkSuRyUoF5nTT6E39copMabDZHOBMFRT3hdhZUDVk3Gw==}
     peerDependencies:
       zod: ^4.6.7
 
@@ -1206,8 +1206,8 @@ packages:
   safer-buffer@2.1.2:
     resolution: {integrity: sha512-YZo3K82SD7Riyi0E1EQPojLz7kpepnSQI9IyPbHHg1XXXevb5dJI7tpyN2ADxGcQbHG7vcyRHk0cbwqcQriUtg==}
 
-  sax@2.0.0:
-    resolution: {integrity: sha512-/uNnF3CshqWeVUk22AKAqN8GSYZL0zUX8dO1IB3GaR+cBHQjCMf41GoQWXX0HIKvUK4AxLhcsY6EYxOVxSzIfg==}
+  sax@2.0.1:
+    resolution: {integrity: sha512-3EGFTcmUfMSr5kv7XkRjsSAGgSza416ZQltLa777RtdT3vQeOO9FIisJzqe/u9dE3/MgFUg9uG5j7T+rHnJrvA==}
     engines: {node: '>=22'}
 
   semver-greatest-satisfied-range@2.0.0:
@@ -1475,14 +1475,14 @@ snapshots:
     dependencies:
       '@codemirror/language': 6.13.1
       '@codemirror/state': 6.7.6
-      '@codemirror/view': 6.44.4
+      '@codemirror/view': 6.44.5
       '@lezer/common': 1.5.7
 
   '@codemirror/language@6.13.1':
     dependencies:
       '@codemirror/state': 6.7.6
       '@codemirror/streamparser': 6.0.0
-      '@codemirror/view': 6.44.4
+      '@codemirror/view': 6.44.5
       '@lezer/common': 1.5.7
       '@lezer/highlight': 1.2.5
       '@lezer/lr': 1.4.14
@@ -1494,7 +1494,7 @@ snapshots:
 
   '@codemirror/streamparser@6.0.0': {}
 
-  '@codemirror/view@6.44.4':
+  '@codemirror/view@6.44.5':
     dependencies:
       '@codemirror/state': 6.7.6
       crelt: 1.0.7
@@ -1589,12 +1589,12 @@ snapshots:
     dependencies:
       callsites: 3.1.0
 
-  '@n8n/expression-runtime@1.7.1':
+  '@n8n/expression-runtime@1.7.2':
     dependencies:
       '@jitl/quickjs-wasmfile-release-sync': 0.32.0
       '@n8n/errors': 1.5.0
       '@n8n/tournament': 2.6.0
-      '@n8n/utils': 2.7.1
+      '@n8n/utils': 2.7.2
       isolated-vm: 7.0.3
       jmespath: 0.16.0
       js-base64: 3.7.8
@@ -1613,7 +1613,7 @@ snapshots:
       esprima-next: 5.8.4
       recast: 0.22.0
 
-  '@n8n/utils@2.7.1':
+  '@n8n/utils@2.7.2':
     dependencies:
       '@n8n/constants': 1.5.1
       jssha: 3.3.1
@@ -2531,14 +2531,14 @@ snapshots:
 
   mute-stdout@2.0.0: {}
 
-  n8n-workflow@3.7.2(zod@4.6.7):
+  n8n-workflow@3.7.3(zod@4.6.7):
     dependencies:
       '@codemirror/autocomplete': 6.20.0
       '@n8n/constants': 1.5.1
       '@n8n/errors': 1.5.0
-      '@n8n/expression-runtime': 1.7.1
+      '@n8n/expression-runtime': 1.7.2
       '@n8n/tournament': 2.6.0
-      '@n8n/utils': 2.7.1
+      '@n8n/utils': 2.7.2
       ast-types: 0.16.1
       axios: 1.22.0
       esprima-next: 5.8.4
@@ -2737,7 +2737,7 @@ snapshots:
 
   safer-buffer@2.1.2: {}
 
-  sax@2.0.0: {}
+  sax@2.0.1: {}
 
   semver-greatest-satisfied-range@2.0.0:
     dependencies:
@@ -2999,7 +2999,7 @@ snapshots:
 
   xml2js@0.6.2:
     dependencies:
-      sax: 2.0.0
+      sax: 2.0.1
       xmlbuilder: 11.0.1
 
   xmlbuilder@11.0.1: {}
